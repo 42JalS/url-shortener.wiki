@@ -4,6 +4,7 @@
 URL /original-url/:convertedUrl
 Method GET 
 HOST localhost:3000
+출력포멧 json
 ```
 * Responses  
 
