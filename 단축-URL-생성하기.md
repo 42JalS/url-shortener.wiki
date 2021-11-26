@@ -4,6 +4,7 @@
 URL /:원본URL 
 Method POST 
 HOST localhost:3000
+출력포멧 json
 ```
 * Responses  
 
