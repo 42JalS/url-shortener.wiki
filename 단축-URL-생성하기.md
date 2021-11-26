@@ -5,10 +5,10 @@ URL /:원본URL
 Method POST 
 HOST localhost:3000
 ```
-*Responses
+* Responses
 |Name|Type|Description|
 |------|---|---|
-|originalUrl|string|테스트3|
-|convertedUrl|string|테스트3|
-|createdAt|string|테스트3|
-|updateAt|string|테스트3|
+|originalUrl|string|converted 전 원본url|
+|convertedUrl|string|converted 된 url|
+|createdAt|string|만들어진 시간|
+|updateAt|string|업데이트된 시간|
