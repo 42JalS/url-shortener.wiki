@@ -16,4 +16,4 @@ URL 단축(URL shortening)은 월드 와이드 웹 상의 긴 URL을 짧게 만�
 > 변환된 url로 원본url을 얻습니다
 
 # 문제 해결
-* 404에러 - 리다이렉션시 404페이지를 반환
+* [404에러](https://github.com/42JalS/url-shortener/wiki/404%EC%97%90%EB%9F%AC) - 리다이렉션시 404페이지를 반환
