@@ -9,3 +9,6 @@ HOST localhost:3000
 |Name|Type|Description|
 |------|---|---|
 |originalUrl|string|converted 되기 전 원본url|
+
+### sample
+`https://localhost:3000/a -> https://github.com/42JalS/url-shortener'
