@@ -1,12 +1,11 @@
-# Requests
-* URL  
+1. Requests 
 ```
 URL /emoji-url/:originalUrl
 Method POST 
 HOST localhost:3000
 출력포멧 json
 ```
-* Responses  
+2. Responses  
 
 |Name|Type|Description|
 |------|---|---|
