@@ -1,8 +1,8 @@
 # Requests
 * URL  
 ```
-URL /emoji-url/:originalUrl
-Method POST 
+URL /original-url/:convertedUrl
+Method GET 
 HOST localhost:3000
 ```
 * Responses  
