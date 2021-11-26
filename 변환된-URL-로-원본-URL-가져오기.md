@@ -1,10 +1,10 @@
-* Requests 
+### Requests 
 ```
 URL /original-url/:convertedUrl
 Method GET 
 HOST localhost:3000
 ```
-* Responses  
+### Responses  
 
 |Name|Type|Description|
 |------|---|---|
