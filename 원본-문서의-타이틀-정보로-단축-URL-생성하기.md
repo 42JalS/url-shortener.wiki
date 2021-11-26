@@ -15,4 +15,4 @@ HOST localhost:3000
 |updateAt|string|업데이트된 시간|
 
 ### Sample
-`
+`https://localhost:3000/API_DOC`
