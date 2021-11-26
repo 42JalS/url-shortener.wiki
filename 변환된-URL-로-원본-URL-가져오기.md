@@ -1,5 +1,4 @@
-# Requests
-* URL  
+* Requests 
 ```
 URL /original-url/:convertedUrl
 Method GET 
